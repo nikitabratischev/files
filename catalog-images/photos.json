@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-12-02",
   "repository": "nikitabratischev/files",
   "branch": "main",
   "baseUrl": "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images",
-  "productCount": 517,
-  "imageAssociations": 549,
-  "uniqueSourceImages": 549,
+  "productCount": 519,
+  "imageAssociations": 551,
+  "uniqueSourceImages": 551,
   "formats": {
     "full": {
       "format": "webp",
@@ -22,9 +22,9 @@
     }
   },
   "totals": {
-    "fullBytes": 9196892,
-    "thumbnailBytes": 2836654,
-    "combinedBytes": 12033546
+    "fullBytes": 9214462,
+    "thumbnailBytes": 2842848,
+    "combinedBytes": 12057310
   },
   "products": {
     "109740192581": {
@@ -14495,6 +14495,60 @@
           "thumbnailHeight": 480,
           "fullBytes": 22444,
           "thumbnailBytes": 7540
+        }
+      ]
+    },
+    "380145112456": {
+      "title": "Memo Memo Tiger`s Nest",
+      "image": "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images/catalog-full/380145112456-01.webp",
+      "thumbnail": "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images/catalog-thumbs/380145112456-01.webp",
+      "images": [
+        "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images/catalog-full/380145112456-01.webp"
+      ],
+      "thumbnails": [
+        "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images/catalog-thumbs/380145112456-01.webp"
+      ],
+      "files": [
+        {
+          "order": 1,
+          "fileName": "380145112456-01.webp",
+          "full": "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images/catalog-full/380145112456-01.webp",
+          "thumbnail": "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images/catalog-thumbs/380145112456-01.webp",
+          "fullPath": "catalog-full/380145112456-01.webp",
+          "thumbnailPath": "catalog-thumbs/380145112456-01.webp",
+          "width": 658,
+          "height": 877,
+          "thumbnailWidth": 360,
+          "thumbnailHeight": 480,
+          "fullBytes": 11354,
+          "thumbnailBytes": 4126
+        }
+      ]
+    },
+    "410091386841": {
+      "title": "Gucci Gucci Rush",
+      "image": "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images/catalog-full/410091386841-01.webp",
+      "thumbnail": "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images/catalog-thumbs/410091386841-01.webp",
+      "images": [
+        "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images/catalog-full/410091386841-01.webp"
+      ],
+      "thumbnails": [
+        "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images/catalog-thumbs/410091386841-01.webp"
+      ],
+      "files": [
+        {
+          "order": 1,
+          "fileName": "410091386841-01.webp",
+          "full": "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images/catalog-full/410091386841-01.webp",
+          "thumbnail": "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images/catalog-thumbs/410091386841-01.webp",
+          "fullPath": "catalog-full/410091386841-01.webp",
+          "thumbnailPath": "catalog-thumbs/410091386841-01.webp",
+          "width": 658,
+          "height": 877,
+          "thumbnailWidth": 360,
+          "thumbnailHeight": 480,
+          "fullBytes": 6216,
+          "thumbnailBytes": 2068
         }
       ]
     }
