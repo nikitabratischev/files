@@ -1,6 +1,6 @@
 {
-  "version": 7,
-  "updatedAt": "2026-09-04",
+  "version": 8,
+  "updatedAt": "2026-12-02",
   "currency": "RUB",
   "volumes": {
     "2": [
@@ -340,11 +340,47 @@
         "category": "Кофр",
         "title": "Чёрный",
         "surcharge": 300,
-        "image": "https://raw.githubusercontent.com/nikitabratischev/files/main/bottle-picker/full/59.webp",
-        "thumbnail": "https://raw.githubusercontent.com/nikitabratischev/files/main/bottle-picker/thumbs/59.webp",
+        "image": "https://raw.githubusercontent.com/nikitabratischev/files/main/bottle-picker/full/59-v2.webp",
+        "thumbnail": "https://raw.githubusercontent.com/nikitabratischev/files/main/bottle-picker/thumbs/59-v2.webp",
         "tildaValue": "59 =+300",
         "isDefault": false,
         "order": 8.5
+      },
+      {
+        "id": "atomizer-60",
+        "tildaCode": "60",
+        "category": "Кофр",
+        "title": "Чёрно-золотой",
+        "surcharge": 300,
+        "image": "https://raw.githubusercontent.com/nikitabratischev/files/main/bottle-picker/full/60.webp",
+        "thumbnail": "https://raw.githubusercontent.com/nikitabratischev/files/main/bottle-picker/thumbs/60.webp",
+        "tildaValue": "60 =+300",
+        "isDefault": false,
+        "order": 8.6
+      },
+      {
+        "id": "atomizer-61",
+        "tildaCode": "61",
+        "category": "Кофр",
+        "title": "Фиолетовый",
+        "surcharge": 300,
+        "image": "https://raw.githubusercontent.com/nikitabratischev/files/main/bottle-picker/full/61.webp",
+        "thumbnail": "https://raw.githubusercontent.com/nikitabratischev/files/main/bottle-picker/thumbs/61.webp",
+        "tildaValue": "61 =+300",
+        "isDefault": false,
+        "order": 8.7
+      },
+      {
+        "id": "atomizer-62",
+        "tildaCode": "62",
+        "category": "Кофр",
+        "title": "Фиолетово-золотой",
+        "surcharge": 300,
+        "image": "https://raw.githubusercontent.com/nikitabratischev/files/main/bottle-picker/full/62.webp",
+        "thumbnail": "https://raw.githubusercontent.com/nikitabratischev/files/main/bottle-picker/thumbs/62.webp",
+        "tildaValue": "62 =+300",
+        "isDefault": false,
+        "order": 8.8
       },
       {
         "id": "atomizer-19",
