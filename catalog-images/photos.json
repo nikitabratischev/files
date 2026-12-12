@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-12",
   "repository": "nikitabratischev/files",
   "branch": "main",
   "baseUrl": "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images",
-  "productCount": 519,
-  "imageAssociations": 551,
-  "uniqueSourceImages": 551,
+  "productCount": 522,
+  "imageAssociations": 554,
+  "uniqueSourceImages": 554,
   "formats": {
     "full": {
       "format": "webp",
@@ -22,9 +22,9 @@
     }
   },
   "totals": {
-    "fullBytes": 9214462,
-    "thumbnailBytes": 2842848,
-    "combinedBytes": 12057310
+    "fullBytes": 9266948,
+    "thumbnailBytes": 2860740,
+    "combinedBytes": 12127688
   },
   "products": {
     "109740192581": {
@@ -14549,6 +14549,87 @@
           "thumbnailHeight": 480,
           "fullBytes": 6216,
           "thumbnailBytes": 2068
+        }
+      ]
+    },
+    "503597607638": {
+      "title": "Amouage Amouage Love Hibiscus",
+      "image": "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images/catalog-full/503597607638-01.webp",
+      "thumbnail": "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images/catalog-thumbs/503597607638-01.webp",
+      "images": [
+        "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images/catalog-full/503597607638-01.webp"
+      ],
+      "thumbnails": [
+        "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images/catalog-thumbs/503597607638-01.webp"
+      ],
+      "files": [
+        {
+          "order": 1,
+          "fileName": "503597607638-01.webp",
+          "full": "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images/catalog-full/503597607638-01.webp",
+          "thumbnail": "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images/catalog-thumbs/503597607638-01.webp",
+          "fullPath": "catalog-full/503597607638-01.webp",
+          "thumbnailPath": "catalog-thumbs/503597607638-01.webp",
+          "width": 658,
+          "height": 877,
+          "thumbnailWidth": 360,
+          "thumbnailHeight": 480,
+          "fullBytes": 11938,
+          "thumbnailBytes": 4654
+        }
+      ]
+    },
+    "386580028547": {
+      "title": "Atkinsons Atkinsons Shine Despite Everything",
+      "image": "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images/catalog-full/386580028547-01.webp",
+      "thumbnail": "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images/catalog-thumbs/386580028547-01.webp",
+      "images": [
+        "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images/catalog-full/386580028547-01.webp"
+      ],
+      "thumbnails": [
+        "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images/catalog-thumbs/386580028547-01.webp"
+      ],
+      "files": [
+        {
+          "order": 1,
+          "fileName": "386580028547-01.webp",
+          "full": "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images/catalog-full/386580028547-01.webp",
+          "thumbnail": "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images/catalog-thumbs/386580028547-01.webp",
+          "fullPath": "catalog-full/386580028547-01.webp",
+          "thumbnailPath": "catalog-thumbs/386580028547-01.webp",
+          "width": 658,
+          "height": 877,
+          "thumbnailWidth": 360,
+          "thumbnailHeight": 480,
+          "fullBytes": 30802,
+          "thumbnailBytes": 9520
+        }
+      ]
+    },
+    "344396999151": {
+      "title": "Hugo Boss Boss The Scent For Her",
+      "image": "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images/catalog-full/344396999151-01.webp",
+      "thumbnail": "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images/catalog-thumbs/344396999151-01.webp",
+      "images": [
+        "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images/catalog-full/344396999151-01.webp"
+      ],
+      "thumbnails": [
+        "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images/catalog-thumbs/344396999151-01.webp"
+      ],
+      "files": [
+        {
+          "order": 1,
+          "fileName": "344396999151-01.webp",
+          "full": "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images/catalog-full/344396999151-01.webp",
+          "thumbnail": "https://raw.githubusercontent.com/nikitabratischev/files/main/catalog-images/catalog-thumbs/344396999151-01.webp",
+          "fullPath": "catalog-full/344396999151-01.webp",
+          "thumbnailPath": "catalog-thumbs/344396999151-01.webp",
+          "width": 658,
+          "height": 877,
+          "thumbnailWidth": 360,
+          "thumbnailHeight": 480,
+          "fullBytes": 9746,
+          "thumbnailBytes": 3718
         }
       ]
     }
